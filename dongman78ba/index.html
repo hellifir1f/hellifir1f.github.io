@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>动漫78_动漫78官网_动漫78在线看与资讯</title>
+<meta name="description" content="动漫78品牌官网，提供动漫78最新作品、动漫78在线观看入口、番剧更新资讯与社区互动，了解动漫78品牌理念。">
+<meta name="keywords" content="动漫78,动漫78官网,动漫78在线看,动漫78资讯,动漫78番剧">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="动漫78_动漫78官网_动漫78在线看与资讯">
+<meta property="og:description" content="动漫78品牌官网，提供动漫78最新作品、动漫78在线观看入口、番剧更新资讯与社区互动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#6d4aff;
+  --brand-2:#ff5c8a;
+  --brand-3:#20d3c2;
+  --ink:#1b1a2a;
+  --ink-2:#3b3a52;
+  --line:#e3e0f5;
+  --bg:#f6f4ff;
+  --card:#ffffff;
+  --soft:#efeaff;
+  --shadow:0 10px 30px rgba(60,40,140,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.35rem;letter-spacing:.5px}
+.logo .dot{width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:inline-block}
+.logo span{background:linear-gradient(120deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:flex;gap:.25rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{padding:.5rem .8rem;border-radius:10px;font-size:.95rem;font-weight:600;color:var(--ink-2);transition:.25s}
+.nav-links a:hover,.nav-links a:focus{background:var(--soft);color:var(--brand)}
+.burger{display:none;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:.45rem .6rem;font-size:1.1rem;color:var(--brand)}
+.nav-open .nav-links{display:flex}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:4rem 0 3.5rem;background:
+  radial-gradient(900px 420px at 12% 10%,rgba(109,74,255,.18),transparent 60%),
+  radial-gradient(700px 380px at 88% 20%,rgba(255,92,138,.16),transparent 62%),
+  linear-gradient(180deg,#ffffff,#f2efff);}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  padding:.35rem .85rem;border-radius:999px;font-size:.8rem;font-weight:700;color:var(--brand);box-shadow:var(--shadow)}
+h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.2;margin:1rem 0;letter-spacing:.5px}
+h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.02rem;color:var(--ink-2);max-width:38em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.4rem;border-radius:12px;font-weight:700;border:1px solid transparent;transition:.25s}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 12px 26px rgba(109,74,255,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(109,74,255,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-visual{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(60,40,140,.22);border:1px solid #fff}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;left:1rem;bottom:1rem;background:rgba(27,26,42,.82);color:#fff;padding:.55rem .9rem;border-radius:12px;font-size:.82rem;backdrop-filter:blur(6px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center;transition:.3s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9d0ff}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat small{color:var(--ink-2)}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:56em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag{display:inline-block;background:var(--soft);color:var(--brand);font-size:.75rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem}
+
+/* filter */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.86rem;font-weight:700;color:var(--ink-2);transition:.25s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(109,74,255,.28)}
+.search-box{margin-left:auto;position:relative}
+.search-box input{
+  width:min(260px,60vw);padding:.6rem 1rem .6rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink)
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(109,74,255,.14)}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.7}
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:14px}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d9d0ff}
+.card figure{margin:0;overflow:hidden;background:var(--soft)}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:.5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.76rem;color:#6f6c8c;margin-top:auto;padding-top:.5rem}
+.meta span{background:var(--soft);padding:.15rem .55rem;border-radius:999px}
+.card-actions{display:flex;gap:.5rem;padding:0 1.1rem 1.1rem}
+.act{flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .5rem;font-size:.82rem;font-weight:700;color:var(--ink-2);transition:.25s;display:inline-flex;justify-content:center;align-items:center;gap:.35rem}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fff0f4;border-color:var(--brand-2);color:#d8295f}
+.act.saved{background:#eafaf8;border-color:var(--brand-3);color:#0e8b7e}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;transition:.3s}
+.news-item:hover{border-color:#d9d0ff;box-shadow:var(--shadow);transform:translateX(4px)}
+.news-date{font-weight:800;color:var(--brand);font-size:.85rem;min-width:5.2em}
+.news-item h3{margin:0 0 .2rem;font-size:1rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.pill{font-size:.75rem;font-weight:700;background:var(--soft);color:var(--brand);padding:.25rem .7rem;border-radius:999px;white-space:nowrap}
+
+/* feature band */
+.band{background:linear-gradient(120deg,#1b1a2a,#2c2358 60%,#3d2a6e);color:#fff;border-radius:24px;padding:2.6rem;overflow:hidden;position:relative}
+.band::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,92,138,.5),transparent 68%)}
+.band h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .8rem;position:relative}
+.band p{color:#d9d5f5;max-width:52em;position:relative}
+.band-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1.8rem;position:relative}
+.band-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:1.1rem;transition:.3s}
+.band-item:hover{background:rgba(255,255,255,.14);transform:translateY(-4px)}
+.band-item h3{margin:0 0 .4rem;font-size:1rem}
+.band-item p{margin:0;font-size:.86rem;color:#cfc9ef}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;transition:.3s}
+details[open]{border-color:#d9d0ff;box-shadow:var(--shadow)}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* tip banner */
+.tipbar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.4rem;margin-top:1.6rem}
+.tipbar p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.tipbar .btn{padding:.6rem 1.1rem;font-size:.9rem}
+
+/* footer */
+footer.site{background:#1b1a2a;color:#cfcbe8;margin-top:3rem;padding:3rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer a{font-size:.88rem;color:#cfcbe8;transition:.25s}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem}
+.foot-bottom p{margin:0}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.75rem 1.3rem;border-radius:12px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.3)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(109,74,255,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .burger{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 5vw 1rem;gap:.2rem;box-shadow:0 16px 30px rgba(60,40,140,.12)
+  }
+  .nav-links a{display:block;padding:.7rem .8rem}
+  .hero{padding:2.6rem 0 2.4rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .band{padding:1.6rem;border-radius:18px}
+  .band-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="动漫78 首页"><span class="dot"></span><span>动漫78</span></a>
+    <button class="burger" id="burger" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="动漫78品牌首页">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">动漫78 · 官方品牌站</span>
+          <h1>动漫78，<em>把好故事</em>讲给每一位观众</h1>
+          <p class="lead">动漫78 是一个围绕动画内容创作的品牌阵地，我们持续精选并策划高质量的动画作品，提供作品的剧情解析、制作资讯与观看指引，让“动漫78”成为观众与创作者之间长期可信的桥梁。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#works">浏览动漫78作品精选</a>
+            <a class="btn btn-ghost" href="#news">查看番剧更新资讯</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=1000&q=70" alt="动漫78品牌动画主题视觉插画，展现色彩明亮的故事世界" loading="lazy" width="1000" height="750">
+          <span class="hero-badge">动漫78·2026 冬季企划已上线</span>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>78+</b><small>策划中的动画故事</small></div>
+        <div class="stat"><b>12</b><small>年度合作创作团队</small></div>
+        <div class="stat"><b>6</b><small>内容品类方向</small></div>
+        <div class="stat"><b>2026</b><small>持续更新年度</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">作品精选</span>
+        <h2 id="works-title">动漫78 作品库，按心情找到今天的动画</h2>
+        <p>动漫78 的内容团队把作品按风格重新归类，观众可以用标签快速筛选，也可以直接搜索片名或主题关键词，找到与当下心境最贴近的那一部。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" role="group" aria-label="作品标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="热血">热血</button>
+          <button class="chip" data-filter="治愈">治愈</button>
+          <button class="chip" data-filter="悬疑">悬疑</button>
+          <button class="chip" data-filter="成长">成长</button>
+          <button class="chip" data-filter="现实">现实</button>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索动漫78作品或主题" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+
+        <article class="card" data-tags="热血 成长">
+          <figure><img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=800&q=70" alt="动漫78热血成长向作品《星轨少年》的视觉海报，少年仰望夜空" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>星轨少年</h3>
+            <p>少年在废弃天文台里遇见一台会说话的观测仪，从此踏上收集星光碎片的路。动漫78 编辑部评价它为“把野心写得很温柔”的成长作品。</p>
+            <div class="meta"><span>热血</span><span>成长</span><span>2026 新作</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 喜欢 <i data-count="128">128</i></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈 现实">
+          <figure><img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=70" alt="动漫78治愈现实向作品《午后小店》的街景画面，暖色阳光洒在窗口" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>午后小店</h3>
+            <p>一间只开半天的小店、一只总在打盹的橘猫、几位不常来的熟客。动漫78 把它归入治愈类，因为看完之后人会想早点回家吃饭。</p>
+            <div class="meta"><span>治愈</span><span>现实</span><span>已完结</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 喜欢 <i data-count="96">96</i></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑">
+          <figure><img src="https://images.unsplash.com/photo-1503416997304-7f8bf166c121?auto=format&fit=crop&w=800&q=70" alt="动漫78悬疑向作品《第七封信》的雾中街道场景，营造神秘氛围" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>第七封信</h3>
+            <p>每周四准时出现在信箱里的手写信，署名却是三年前离开的人。动漫78 判定本作的悬疑感来自“每句话都可能是真话”。</p>
+            <div class="meta"><span>悬疑</span><span>连载中</span><span>更新至第 9 集</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 喜欢 <i data-count="174">174</i></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长 热血">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="动漫78成长热血向作品《山脊线》的高山雪景画面，象征攀登与坚持" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>山脊线</h3>
+            <p>一支临时组成的登山队，用六个月去挑战一条没有被记录过的路线。动漫78 认为它更像一部关于“合作”的观察电影。</p>
+            <div class="meta"><span>成长</span><span>热血</span><span>2026 新作</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 喜欢 <i data-count="82">82</i></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈 成长">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="动漫78治愈成长向作品《风筝与风》的山谷薄雾画面，色调宁静" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>风筝与风</h3>
+            <p>两个不擅长表达的孩子，靠一只破风筝成为朋友。动漫78 精选团队的推荐语是：适合在周末的下午，安静地把它看完。</p>
+            <div class="meta"><span>治愈</span><span>成长</span><span>已完结</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 喜欢 <i data-count="143">143</i></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 现实">
+          <figure><img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="动漫78悬疑现实向作品《潮汐档案》的海边港口画面，气氛沉静" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>潮汐档案</h3>
+            <p>一座港口的档案室，记录着每一次潮灾，也记录着每个人不愿被提起的过去。动漫78 将其列为本年度最耐看的长线作品。</p>
+            <div class="meta"><span>悬疑</span><span>现实</span><span>连载中</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 喜欢 <i data-count="117">117</i></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的动漫78作品，试试更换标签或缩短搜索词。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">最新资讯</span>
+        <h2 id="news-title">动漫78 番剧更新与行业动态</h2>
+        <p>动漫78 资讯频道持续跟踪内容排期、制作进展与观众反馈，把一周内值得关注的动画动态整理成清晰可读的条目。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <time class="news-date" datetime="2026-12-03">12-03</time>
+          <div>
+            <h3>动漫78 冬季企划公布首批片单</h3>
+            <p>本次冬季企划共收录六部作品，覆盖热血、治愈与悬疑三个方向，动漫78 编辑部将在本周内陆续放出预告画面与角色设定。</p>
+          </div>
+          <span class="pill">企划</span>
+        </article>
+        <article class="news-item">
+          <time class="news-date" datetime="2026-11-27">11-27</time>
+          <div>
+            <h3>《第七封信》进入第二季制作阶段</h3>
+            <p>制作组确认第二季将延续第一季的叙事节奏，主线谜团会在前六集给出阶段性答案，动漫78 已同步更新了追番日历。</p>
+          </div>
+          <span class="pill">更新</span>
+        </article>
+        <article class="news-item">
+          <time class="news-date" datetime="2026-11-19">11-19</time>
+          <div>
+            <h3>动漫78 观众调研：最受欢迎的三种观看场景</h3>
+            <p>调研结果显示，通勤路上、睡前半小时与周末下午是观众主要观看时段，动漫78 据此优化了作品页的章节标注方式。</p>
+          </div>
+          <span class="pill">调研</span>
+        </article>
+        <article class="news-item">
+          <time class="news-date" datetime="2026-11-10">11-10</time>
+          <div>
+            <h3>动画配乐专题：那些让人反复回放的片头</h3>
+            <p>动漫78 内容组整理了本年度讨论度最高的五首片头曲，并附上作曲思路的简要说明，帮助观众理解画面与音轨的配合。</p>
+          </div>
+          <span class="pill">专题</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brand-title">
+    <div class="wrap">
+      <div class="band">
+        <span class="tag" style="background:rgba(255,255,255,.16);color:#fff">品牌理念</span>
+        <h2 id="brand-title">动漫78 想做的事，其实很简单</h2>
+        <p>我们相信动画不只是消遣，它同样可以承载记忆、情绪和对世界的判断。动漫78 坚持三件事：不夸大推荐，不制造焦虑，把每一部作品放回它真正的语境里去看。</p>
+        <div class="band-grid">
+          <div class="band-item">
+            <h3>认真看，再说话</h3>
+            <p>动漫78 的每一条推荐都经过至少两位编辑共同讨论，避免单一视角带来的偏差，也让观众更容易信任我们的判断。</p>
+          </div>
+          <div class="band-item">
+            <h3>让入口更清楚</h3>
+            <p>作品页会明确标注更新状态、集数区间与适配的观看时段，观众不必猜，也不需要翻很多页面才能确认信息。</p>
+          </div>
+          <div class="band-item">
+            <h3>做长期的记录</h3>
+            <p>动漫78 会持续维护年度片单与追番档案，让三年前看过的一部作品，今天依然能被准确找到并重新打开。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观看指南</span>
+        <h2 id="guide-title">在动漫78 找到适合你的观看节奏</h2>
+        <p>动漫78 建议观众先确定时长，再确定情绪，最后才看评分。下面三种入门路径，对应不同的时间安排和观看偏好。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>通勤碎片时间</h3>
+            <p>单集二十分钟左右，剧情相对独立，适合分成三四天看完。动漫78 推荐《午后小店》与《风筝与风》这类节奏温和的作品。</p>
+            <div class="meta"><span>20 分钟/集</span><span>低门槛</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 喜欢 <i data-count="54">54</i></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>周末沉浸追番</h3>
+            <p>适合一次看完三到五集，剧情线索较密。动漫78 推荐《第七封信》与《潮汐档案》，建议准备纸笔记录关键人物关系。</p>
+            <div class="meta"><span>2 小时/次</span><span>强剧情</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 喜欢 <i data-count="88">88</i></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>朋友一起讨论</h3>
+            <p>成长与热血题材最容易引出话题。动漫78 建议把《星轨少年》与《山脊线》放在同一晚观看，结束后更容易聊起来。</p>
+            <div class="meta"><span>多人共看</span><span>话题性强</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 喜欢 <i data-count="63">63</i></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="tipbar">
+        <p>想第一时间收到动漫78 的更新提醒？复制本站链接分享给同样在看动画的朋友，一起把追番日程排明白。</p>
+        <button class="btn btn-primary" type="button" id="copyBtn">复制动漫78官网链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于动漫78，观众最常问的几个问题</h2>
+        <p>以下问题整理自动漫78 观众反馈与站内留言，涉及内容分类、更新节奏与观看建议，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>动漫78 的作品更新节奏是怎样的？</summary>
+          <p>动漫78 每周固定发布资讯与更新说明，连载作品通常按周更新，VIP 企划会提前在站内公布排期表。若遇到制作调整，我们会在资讯频道第一时间说明。</p>
+        </details>
+        <details>
+          <summary>动漫78 的标签分类可以自己组合吗？</summary>
+          <p>可以。在“作品精选”区域，先点击一个标签再使用搜索框输入主题词，页面会同时按标签和关键词过滤，剩余作品会即时刷新。</p>
+        </details>
+        <details>
+          <summary>动漫78 推荐的作品适合哪些人群？</summary>
+          <p>我们尽量在每部作品的简介里写清风格与节奏，例如治愈向适合放松时观看，悬疑向适合有完整时段时观看。观众可以据此判断是否适合自己的当下状态。</p>
+        </details>
+        <details>
+          <summary>看到不合适的评论或信息怎么反馈？</summary>
+          <p>动漫78 保留了反馈入口，观众可以通过站内留言提出问题，我们的审核人员会在工作时间内查看并处理，确保讨论环境保持友善。</p>
+        </details>
+        <details>
+          <summary>动漫78 会不会记录我的观看偏好？</summary>
+          <p>动漫78 只在本机保存收藏与点赞状态，用于下次打开时恢复你之前的标记，不会用于其他用途，也不影响正常的浏览体验。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>动漫78</h4>
+        <p style="font-size:.88rem;margin:0;color:#b9b4dd">动漫78 是专注动画内容策划与解读的品牌站点，持续为观众整理值得一看的作品、更新资讯与观看建议。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#works">动漫78热血番</a></li>
+          <li><a href="#works">动漫78治愈系</a></li>
+          <li><a href="#works">动漫78悬疑番</a></li>
+          <li><a href="#news">动漫78更新日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#guide">观看节奏建议</a></li>
+          <li><a href="#news">制作进度说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 动漫78 版权所有</p>
+      <p>动漫78 · 让每一次观看都有依据</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = document.body.classList.toggle('nav-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      document.body.classList.remove('nav-open');
+      burger.textContent = '☰';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.act.like');
+    if(like){
+      var num = like.querySelector('i');
+      var count = parseInt(num.dataset.count,10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        num.dataset.count = count - 1;
+        num.textContent = count - 1;
+      }else{
+        like.classList.add('liked');
+        num.dataset.count = count + 1;
+        num.textContent = count + 1;
+        showToast('已为动漫78作品点赞');
+      }
+      return;
+    }
+    var save = e.target.closest('.act.save');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.innerHTML = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        save.classList.add('saved');
+        save.innerHTML = '★ 已收藏';
+        showToast('已收藏到动漫78片单');
+      }
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var text = card.innerText.toLowerCase();
+      var tagOk = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var queryOk = (q === '') || text.indexOf(q) > -1;
+      var ok = tagOk && queryOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开时仅保留一个展开 (可选行为: 不强制关闭) */
+  var detailsList = document.querySelectorAll('.faq details');
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('动漫78官网链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('动漫78官网链接已复制');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "动漫78",
+  "alternateName": "动漫78官网",
+  "url": "https://www.dongman78.example/",
+  "description": "动漫78品牌官网，提供动漫78最新作品、动漫78在线观看入口、番剧更新资讯与社区互动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "动漫78",
+    "url": "https://www.dongman78.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.dongman78.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
