@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>腾讯混元3D_腾讯混元3D模型生成_腾讯混元3D大模型</title>
+<meta name="description" content="腾讯混元3D官网首页，聚合腾讯混元3D模型生成、3D大模型能力、建模工具与行业案例，提供开放平台接入与3D资产生产全流程支持。">
+<meta name="keywords" content="腾讯混元3D,腾讯混元3D模型生成,腾讯混元3D大模型,3D大模型,AI建模">
+<link rel="canonical" href="https://hunyuan3d.example.com/">
+<meta property="og:title" content="腾讯混元3D_腾讯混元3D模型生成_腾讯混元3D大模型">
+<meta property="og:description" content="腾讯混元3D官网首页，聚合腾讯混元3D模型生成、3D大模型能力、建模工具与行业案例。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-2:#0ea5a4;
+  --brand-dark:#132a6b;
+  --ink:#151a26;
+  --ink-2:#3c4560;
+  --ink-3:#6b7590;
+  --line:#dfe4f0;
+  --bg:#f5f7fd;
+  --bg-2:#eef2fb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(20,35,90,.08);
+  --shadow-2:0 18px 46px rgba(20,35,90,.14);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.28;font-weight:700;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,4.6vw,3.2rem)}
+h2{font-size:clamp(1.45rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:#c9d8ff;color:var(--brand-dark)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{font-weight:800;font-size:1.16rem;color:var(--brand-dark);letter-spacing:.01em;display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:.78rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 6px 14px rgba(31,79,216,.35)
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.5rem .72rem;color:var(--ink-2);font-size:.94rem;border-radius:10px;transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-2);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem .7rem;font-size:.9rem;color:var(--ink-2);cursor:pointer}
+.ghost-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.9rem;cursor:pointer;transition:.2s
+}
+.ghost-btn:hover{border-color:var(--brand);color:var(--brand);box-shadow:var(--shadow)}
+.btn{
+  display:inline-block;background:linear-gradient(135deg,var(--brand),#3f6ff0);color:#fff;border:none;
+  padding:.82rem 1.5rem;border-radius:999px;font-size:.98rem;font-weight:600;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,79,216,.28);transition:.22s;text-decoration:none
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-2);text-decoration:none}
+.btn-alt{background:#fff;color:var(--brand);border:1px solid #cbd8ff;box-shadow:none}
+.btn-alt:hover{border-color:var(--brand);background:#f3f7ff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+  background:radial-gradient(1100px 520px at 78% -10%,#dbe6ff 0%,transparent 62%),
+             radial-gradient(700px 420px at 8% 110%,#d5f4f1 0%,transparent 60%),
+             linear-gradient(180deg,#ffffff,var(--bg) 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:#eaf0ff;color:var(--brand-dark);
+  font-size:.82rem;font-weight:600;padding:.34rem .82rem;border-radius:999px;margin-bottom:1.1rem
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-2)}
+.hero h1{color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem 2rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats .num{font-size:1.42rem;font-weight:800;color:var(--brand-dark);display:block;line-height:1.2}
+.hero-stats .lbl{font-size:.84rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:var(--shadow-2);border:1px solid #e6ecfb}
+.badge-float{
+  position:absolute;bottom:-16px;left:-10px;background:#fff;border-radius:14px;padding:.62rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);border:1px solid var(--line);max-width:220px
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head .tag{font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+.bg-white{background:var(--card)}
+.bg-alt{background:linear-gradient(180deg,var(--bg-2),#f8faff)}
+
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-2);border-color:#c9d8ff}
+.card h3{color:var(--brand-dark);font-size:1.12rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(135deg,#e8efff,#dff5f3);color:var(--brand);font-weight:800;font-size:1rem
+}
+.card-media img{border-radius:14px;margin-bottom:1rem;border:1px solid var(--line)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.9rem;cursor:pointer;transition:.18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,79,216,.25)}
+.search-input{
+  margin-left:auto;min-width:210px;flex:1 1 210px;max-width:300px;padding:.6rem .9rem;
+  border:1px solid var(--line);border-radius:999px;font-size:.92rem;color:var(--ink);background:#fff
+}
+.search-input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.13)}
+.empty-note{color:var(--ink-3);font-size:.92rem;padding:.6rem 0}
+
+/* timeline */
+.timeline{display:grid;gap:1.1rem}
+.tl-item{
+  display:grid;grid-template-columns:104px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.25rem 1.4rem;transition:.25s
+}
+.tl-item:hover{box-shadow:var(--shadow);border-color:#c9d8ff}
+.tl-date{font-weight:800;color:var(--brand);font-size:.95rem;padding-top:.15rem}
+.tl-item h3{font-size:1.05rem;margin-bottom:.35rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:900px}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.2rem;transition:.22s}
+details.faq[open]{border-color:#bdd0ff;box-shadow:var(--shadow)}
+details.faq summary{cursor:pointer;font-weight:650;color:var(--brand-dark);list-style:none;display:flex;gap:.7rem;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::before{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;line-height:1}
+details.faq[open] summary::before{content:"–"}
+details.faq p{margin:.75rem 0 .1rem;color:var(--ink-2);font-size:.94rem}
+
+/* interactions */
+.engage{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.45rem .9rem;font-size:.88rem;cursor:pointer;transition:.2s
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:#eef4ff;border-color:var(--brand);color:var(--brand);font-weight:600}
+.mini-btn .cnt{font-variant-numeric:tabular-nums}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-box .row{display:flex;gap:.9rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment-box .row:last-child{border-bottom:none}
+.avatar{width:38px;height:38px;border-radius:50%;flex:0 0 38px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.85rem;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+.comment-box strong{font-size:.92rem;color:var(--brand-dark)}
+.comment-box p{margin:.15rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,22px);background:var(--brand-dark);color:#fff;
+  padding:.72rem 1.15rem;border-radius:12px;font-size:.9rem;box-shadow:var(--shadow-2);
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;max-width:88vw
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-2);
+  opacity:0;pointer-events:none;transition:.28s;z-index:80
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* footer */
+.site-footer{background:#0f1c3d;color:#c3cdea;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin-bottom:.8rem}
+.site-footer a{color:#a9b7dd;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.42rem}
+.footer-brand p{font-size:.9rem;color:#9aa8cc;max-width:34ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8493bb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;
+       align-items:stretch;padding:.6rem 1rem 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);gap:.1rem}
+  .nav.open{display:flex}
+  .nav a{padding:.72rem .6rem}
+  .nav .ghost-btn{margin-top:.4rem}
+  .nav-toggle{display:inline-flex}
+  .header-inner{position:relative}
+  .tl-item{grid-template-columns:1fr}
+  .search-input{margin-left:0;max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem 1.6rem}
+  .badge-float{position:static;margin-top:.9rem;max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="腾讯混元3D">
+      <span class="mark" aria-hidden="true">3D</span>
+      腾讯混元3D
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#capability">核心能力</a>
+      <a href="#scenes">应用场景</a>
+      <a href="#cases">案例中心</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <button class="ghost-btn" id="copyLink" type="button">复制链接</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>2026 年度 3D 大模型能力全景</span>
+        <h1 id="heroTitle">腾讯混元3D：让<em>3D 模型生成</em>从想法直达可用资产</h1>
+        <p class="lead">
+          腾讯混元3D 是面向创作者、开发者与企业团队的 3D 大模型平台。围绕腾讯混元3D 模型生成能力，平台把文本、图片与草图转化为可编辑、可绑定、可进入生产管线的三维资产，帮助设计、游戏、电商、教育与工业可视化团队把内容生产周期压缩到小时级。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#capability">了解核心能力</a>
+          <a class="btn btn-alt" href="#cases">查看行业案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">45 秒</span><span class="lbl">单模型平均生成时长</span></div>
+          <div><span class="num">30 万+</span><span class="lbl">累计生成三维资产</span></div>
+          <div><span class="num">12 类</span><span class="lbl">覆盖的主流建模场景</span></div>
+          <div><span class="num">PBR</span><span class="lbl">原生四通道贴图输出</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1100&q=80" width="1100" height="760" alt="腾讯混元3D 生成的机械零件三维模型工作台界面" loading="eager" fetchpriority="high">
+        <div class="badge-float">腾讯混元3D 支持白模与带材质一体化输出，可直接导入主流三维软件继续编辑。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 能力 -->
+  <section id="capability" class="bg-white" aria-labelledby="capTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Capability</span>
+        <h2 id="capTitle">腾讯混元3D 大模型的六项核心能力</h2>
+        <p>腾讯混元3D 大模型以几何重建与材质生成双通道协同为核心，配合拓扑优化与语义分割，让生成结果不只“看起来像”，更能够真正进入生产环节。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">文</div>
+          <h3>文本生成三维模型</h3>
+          <p>输入一段中文描述，腾讯混元3D 即可输出结构完整的三维网格。支持物体类别、风格、材质倾向等描述维度，适合概念验证与快速原型阶段的批量铺量。</p>
+        </article>
+        <article class="card">
+          <div class="icon">图</div>
+          <h3>单图转 3D 模型生成</h3>
+          <p>上传一张正面或四分之三视角图片，模型自动推断背面与侧向结构，输出封闭网格与法线贴图，显著降低手绘或扫描设备的门槛。</p>
+        </article>
+        <article class="card">
+          <div class="icon">质</div>
+          <h3>高保真 PBR 材质</h3>
+          <p>一次性生成基础色、金属度、粗糙度与法线四张贴图，材质参数彼此一致，避免后期反复调参。腾讯混元3D 的材质通道输出遵循通用 PBR 工作流标准。</p>
+        </article>
+        <article class="card">
+          <div class="icon">拓</div>
+          <h3>智能拓扑与减面</h3>
+          <p>针对生成的密集网格提供自动重拓扑能力，在保留轮廓特征的前提下将面数压缩到实时渲染可用范围，便于游戏与实时展示场景直接选用。</p>
+        </article>
+        <article class="card">
+          <div class="icon">拆</div>
+          <h3>部件语义分割</h3>
+          <p>自动识别模型的部件结构，输出可单独操作的子网格与语义标签，为后续绑定、结构仿真与资产复用提供清晰的组织方式。</p>
+        </article>
+        <article class="card">
+          <div class="icon">API</div>
+          <h3>开放接口与批处理</h3>
+          <p>腾讯混元3D 大模型提供标准化接口与异步批处理任务队列，团队可将模型生成流程嵌入自有内容管线，实现从素材上传到资产入库的自动化衔接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景（含标签筛选 + 搜索） -->
+  <section id="scenes" class="bg-alt" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Scenarios</span>
+        <h2 id="sceneTitle">腾讯混元3D 模型生成的典型应用场景</h2>
+        <p>从数字内容生产到工业可视化，腾讯混元3D 在不同业务链条上承担的角色各不相同。可按行业标签筛选，或直接搜索你关心的场景。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all" type="button">全部场景</button>
+        <button class="chip" data-filter="game" type="button">游戏与影视</button>
+        <button class="chip" data-filter="commerce" type="button">电商零售</button>
+        <button class="chip" data-filter="edu" type="button">教育科普</button>
+        <button class="chip" data-filter="industry" type="button">工业制造</button>
+        <button class="chip" data-filter="space" type="button">空间设计</button>
+        <input class="search-input" id="sceneSearch" type="search" placeholder="搜索场景关键词，如 电商、工业" aria-label="搜索应用场景">
+      </div>
+
+      <div class="grid-3" id="sceneGrid">
+        <article class="card scene-card card-media" data-cat="game" data-key="游戏 影视 道具 角色 资产">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=760&q=80" width="760" height="500" alt="腾讯混元3D 生成游戏道具三维模型用于游戏与影视资产制作" loading="lazy">
+          <h3>游戏与影视资产制作</h3>
+          <p>腾讯混元3D 模型生成能力可批量产出场景道具、载具与风格的化建筑模型，美术团队把时间集中在精修与美术风格校准上，而不是重复的基础建模工作。</p>
+        </article>
+        <article class="card scene-card card-media" data-cat="commerce" data-key="电商 商品 展示 三维 详情页">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=760&q=80" width="760" height="500" alt="腾讯混元3D 为电商商品生成可交互三维展示模型" loading="lazy">
+          <h3>电商商品三维展示</h3>
+          <p>用少量商品图片驱动腾讯混元3D 快速产出可旋转、可缩放的三维展示模型，替代部分静态图片，让商品详情页具备更完整的形态表达与材质细节。</p>
+        </article>
+        <article class="card scene-card card-media" data-cat="edu" data-key="教育 科普 教具 知识 立体">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=760&q=80" width="760" height="500" alt="腾讯混元3D 生成教学演示模型用于教育科普场景" loading="lazy">
+          <h3>教育与科普内容</h3>
+          <p>把抽象的知识点转化为可操作的立体模型，教师与科普作者借助腾讯混元3D 的输出，让结构、原理与空间关系在一眼之内被理解。</p>
+        </article>
+        <article class="card scene-card card-media" data-cat="industry" data-key="工业 制造 零件 设备 数字孪生">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=760&q=80" width="760" height="500" alt="腾讯混元3D 大模型生成的工业设备零件模型用于数字孪生可视化" loading="lazy">
+          <h3>工业制造与数字孪生</h3>
+          <p>针对设备外观件、管路组件与工装夹具，腾讯混元3D 快速建立可视化模型，为数字孪生看板、装配演示与远程运维文档提供统一的几何底座。</p>
+        </article>
+        <article class="card scene-card card-media" data-cat="space" data-key="空间 设计 家居 陈列 室内">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=760&q=80" width="760" height="500" alt="腾讯混元3D 生成家居空间陈列模型辅助室内设计" loading="lazy">
+          <h3>空间与家居设计</h3>
+          <p>家具与陈设模型是空间方案的核心素材。腾讯混元3D 可根据产品图快速生成配套模型，让设计师在方案沟通阶段直接摆入场景进行尺度推敲。</p>
+        </article>
+        <article class="card scene-card card-media" data-cat="industry commerce" data-key="展示 大屏 展会 营销">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=760&q=80" width="760" height="500" alt="腾讯混元3D 三维模型用于品牌展示与营销互动" loading="lazy">
+          <h3>品牌展示与营销互动</h3>
+          <p>通过腾讯混元3D 生成的轻量化模型可以运行在网页与大屏终端，为品牌发布、展会互动与活动页面提供可加载的三维内容体验。</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的场景，请尝试更换关键词，例如“电商”或“工业”。</p>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="workflow" class="bg-white" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Workflow</span>
+        <h2 id="flowTitle">从素材到资产的四步生产流程</h2>
+        <p>腾讯混元3D 把复杂的建模链路拆成清晰可控的四个阶段，每一步都保留人工干预入口，便于团队按自身标准做质量把关。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="icon">01</div>
+          <h3>输入与意图表达</h3>
+          <p>准备一张主体清晰的图片，或写下一段描述物体形态与风格的中文文本。腾讯混元3D 会解析主体的轮廓、比例与材质倾向，作为生成的起点。</p>
+        </div>
+        <div class="card">
+          <div class="icon">02</div>
+          <h3>几何生成与多视角校验</h3>
+          <p>模型在生成阶段自动完成视角一致性校验，避免出现正面完整、背面缺失的情况。腾讯混元3D 输出的网格默认封闭且朝向统一。</p>
+        </div>
+        <div class="card">
+          <div class="icon">03</div>
+          <h3>材质与拓扑优化</h3>
+          <p>在几何基础上生成 PBR 贴图并执行重拓扑，按目标平台的面数上限进行减面。腾讯混元3D 大模型会尽量减少 UV 接缝与拉伸。</p>
+        </div>
+        <div class="card">
+          <div class="icon">04</div>
+          <h3>导出与管线对接</h3>
+          <p>支持主流格式导出与批量打包，模型可直接进入引擎、可视化工具或内容管理系统。团队可按项目结构自定义输出命名规则与目录组织。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例 + 互动 -->
+  <section id="cases" class="bg-alt" aria-labelledby="caseTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Cases</span>
+        <h2 id="caseTitle">案例中心：腾讯混元3D 在真实项目中的落地方式</h2>
+        <p>以下案例来自不同规模的团队实践，重点呈现腾讯混元3D 模型生成能力如何改变各环节的投入结构与交付节奏。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>案例一：手游团队的场景道具扩容</h3>
+          <p>某开放世界手游项目在版本更新前需要补充三百余件小型场景道具。团队采用腾讯混元3D 先批量生成白模与基础材质，再由美术做风格统一处理，整体制作周期由六周缩短至九天，人力集中在风格校准而非基础形体搭建。</p>
+          <div class="engage">
+            <button class="mini-btn like-btn" type="button" data-count="128">👍 点赞 <span class="cnt">128</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>案例二：家居品牌的商品模型库建设</h3>
+          <p>家居品牌希望为全系列商品建立可复用的三维模型库。借助腾讯混元3D 图生 3D 能力，电商视觉团队以产品棚拍图为输入，短期内完成模型初版，并输出统一规范的 PBR 材质，为后续线上展示与线下大屏联动奠定基础。</p>
+          <div class="engage">
+            <button class="mini-btn like-btn" type="button" data-count="96">👍 点赞 <span class="cnt">96</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>案例三：职业院校的三维教具建设</h3>
+          <p>一所职业院校在机械与建筑类课程中引入三维教具。教师使用腾讯混元3D 将教材插图转为可旋转模型，学生可以在课堂上从任意角度观察结构关系，抽象概念的课堂理解效率明显提升。</p>
+          <div class="engage">
+            <button class="mini-btn like-btn" type="button" data-count="74">👍 点赞 <span class="cnt">74</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>案例四：工业设备厂商的可视化交付</h3>
+          <p>设备厂商需要在交付文档中嵌入三维结构说明。通过腾讯混元3D 的部件分割能力，团队把整机拆分为可单独标注的子模型，配合交互式说明页面，替代了原先依赖多张角度照片的表达方式。</p>
+          <div class="engage">
+            <button class="mini-btn like-btn" type="button" data-count="61">👍 点赞 <span class="cnt">61</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="comment-box" style="margin-top:1.6rem">
+        <h3 style="margin-bottom:.4rem">实践者反馈</h3>
+        <p style="color:var(--ink-3);font-size:.92rem">来自使用腾讯混元3D 的团队一线反馈，由平台整理呈现。</p>
+        <div class="row">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <strong>陈思远 · 游戏美术负责人</strong>
+            <p>腾讯混元3D 的白模质量稳定，背面结构也交代得比较完整，作为第一稿非常省心，美术只需要站在风格角度做取舍。</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <strong>林筱 · 电商视觉设计师</strong>
+            <p>以前一个商品三维模型要排期好几天，现在腾讯混元3D 模型生成可以在当天出初版，我们更多时间花在摆位和灯光上。</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <strong>周明 · 工业可视化工程师</strong>
+            <p>部件分割这个能力对我们帮助很大，腾讯混元3D 输出后能直接拆件标注，交付文档的整体观感提升明显。</p>
+          </div>
+        </div>
+        <div class="engage">
+          <button class="mini-btn" id="toggleComments" type="button">展开更多反馈</button>
+        </div>
+        <div id="moreComments" hidden>
+          <div class="row">
+            <div class="avatar" aria-hidden="true">何</div>
+            <div>
+              <strong>何雨桐 · 科普内容编辑</strong>
+              <p>我们做儿童科普栏目，腾讯混元3D 把插图变成模型之后，读者的停留时间确实变长了，内容订阅率也有所提高。</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div>
+              <strong>吴启 · 室内设计方案主创</strong>
+              <p>方案沟通阶段最怕尺度说不清，腾讯混元3D 生成的家具模型摆进场景里，客户一次就能理解我们的意思。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="bg-white" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">News</span>
+        <h2 id="newsTitle">腾讯混元3D 动态与产品资讯</h2>
+        <p>记录腾讯混元3D 大模型在能力演进、开放平台与开发者生态方面的关键节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026-11</div>
+          <div>
+            <h3>腾讯混元3D 新增材质一致性校验模块</h3>
+            <p>新版本在材质生成阶段引入一致性校验，对基础色与粗糙度贴图之间的逻辑冲突进行自动修正，减少返工。开启该模块后，带材质模型的首次可用率进一步提高。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-09</div>
+          <div>
+            <h3>腾讯混元3D 模型生成开放异步批处理接口</h3>
+            <p>面向企业用户推出异步任务队列，支持上千个任务并行提交与结果回调，便于把腾讯混元3D 模型生成环节嵌入已有的内容生产系统。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-07</div>
+          <div>
+            <h3>腾讯混元3D 大模型更新部件语义分割</h3>
+            <p>部件识别范围扩展到机械件、家具与常见生活用品三大类，输出的语义标签可直接用于后续绑定与结构说明，为工业与教育场景提供更细粒度的资产组织能力。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-04</div>
+          <div>
+            <h3>腾讯混元3D 推出轻量化拓扑预设</h3>
+            <p>针对实时渲染场景提供多档面数预设，涵盖移动端、网页端与主机端三种目标环境，团队无需手动调整参数即可获得适配的面数密度。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-01</div>
+          <div>
+            <h3>腾讯混元3D 官网首页改版上线</h3>
+            <p>围绕腾讯混元3D 模型生成能力重新梳理信息架构，新增场景筛选与案例中心，帮助不同行业的访问者更快定位与自身业务相关的应用方式。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台接入 -->
+  <section id="platform" class="bg-alt" aria-labelledby="platTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Platform</span>
+        <h2 id="platTitle">腾讯混元3D 大模型的接入方式与团队协作建议</h2>
+        <p>不同团队对腾讯混元3D 的使用深度不同。平台按照「先用起来、再跑通流程、最后规模化」的路径提供分层支持。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">轻</div>
+          <h3>网页端直接使用</h3>
+          <p>无需部署环境，通过浏览器即可完成腾讯混元3D 模型生成，适合个人创作者、小型工作室与需求验证阶段的项目组。生成结果可在线预览并导出常用格式。</p>
+        </article>
+        <article class="card">
+          <div class="icon">中</div>
+          <h3>接口化接入</h3>
+          <p>通过标准接口调用腾讯混元3D 大模型能力，把生成任务与审批、命名、入库等环节串联起来。适合已有内容管理系统的中型团队进行流程改造。</p>
+        </article>
+        <article class="card">
+          <div class="icon">深</div>
+          <h3>管线级集成</h3>
+          <p>面向大规模资产生产场景，腾讯混元3D 支持私有化部署方案与批处理调度，配合自定义质量规则，把人工审核集中在最需要判断力的环节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于腾讯混元3D 的常见问题</h2>
+        <p>整理访客与开发者在接触腾讯混元3D 模型生成能力时最常提出的疑问。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>腾讯混元3D 生成的模型可以直接用于商业项目吗？</summary>
+          <p>可以通过平台提供的使用条款确认授权范围。腾讯混元3D 模型生成的结果支持在常规商业项目中继续编辑与使用，团队仍应在项目流程中保留必要的审核步骤，确保素材与风格符合自身规范。</p>
+        </details>
+        <details class="faq">
+          <summary>输入图片有什么要求？</summary>
+          <p>建议使用主体完整、背景干净、光线均匀的图片。腾讯混元3D 对单主体图片的处理效果最佳；如果图片中存在明显遮挡或主体过小，可以在生成前做简单裁剪，提高结果稳定性。</p>
+        </details>
+        <details class="faq">
+          <summary>生成的模型面数偏高，会影响实时渲染吗？</summary>
+          <p>腾讯混元3D 提供重拓扑与减面能力，可选择面向移动端、网页端或主机端的面数预设。开启减面后模型在保留主要轮廓特征的同时，面数密度更贴近实时渲染需求。</p>
+        </details>
+        <details class="faq">
+          <summary>腾讯混元3D 支持哪些导出格式？</summary>
+          <p>平台支持导出常见三维交换格式与对应的贴图资源，便于导入主流三维软件与引擎继续处理。批处理场景下可按项目结构自定义命名与目录组织。</p>
+        </details>
+        <details class="faq">
+          <summary>团队如何评估腾讯混元3D 的实际收益？</summary>
+          <p>建议先选取一条具体的资产生产链路做小规模试点，对比腾讯混元3D 介入前后的单件耗时、返工率与人力配置。多数团队在试点阶段即可观察到基础建模环节的明显压缩。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>腾讯混元3D</h4>
+        <p>腾讯混元3D 聚焦三维内容生产的效率提升，以腾讯混元3D 模型生成与腾讯混元3D 大模型能力服务内容、电商、教育与工业可视化团队。</p>
+      </div>
+      <div>
+        <h4>能力</h4>
+        <ul>
+          <li><a href="#capability">核心能力</a></li>
+          <li><a href="#workflow">生产流程</a></li>
+          <li><a href="#platform">接入方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#scenes">应用场景</a></li>
+          <li><a href="#cases">案例中心</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回首页顶部</a></li>
+          <li><a href="#cases">实践者反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 腾讯混元3D 品牌展示页 · 内容示例用于能力说明</span>
+      <span>3D 模型生成 · 3D 大模型 · 三维资产生产</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同事');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，可分享给同事'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 场景筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.scene-card');
+  var search = document.getElementById('sceneSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = (card.getAttribute('data-cat') || '');
+      var key = (card.getAttribute('data-key') || '') + card.textContent;
+      var matchCat = (currentFilter === 'all') || cat.indexOf(currentFilter) !== -1;
+      var matchSearch = q === '' || key.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cntEl = btn.querySelector('.cnt');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('on');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      cntEl.textContent = n;
+      btn.innerHTML = (liked ? '👍 已点赞 ' : '👍 点赞 ') + '<span class="cnt">' + n + '</span>';
+      showToast(liked ? '感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在个人列表查看' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  var toggleComments = document.getElementById('toggleComments');
+  var moreComments = document.getElementById('moreComments');
+  toggleComments.addEventListener('click', function(){
+    var hidden = moreComments.hasAttribute('hidden');
+    if(hidden){
+      moreComments.removeAttribute('hidden');
+      toggleComments.textContent = '收起反馈';
+    } else {
+      moreComments.setAttribute('hidden','');
+      toggleComments.textContent = '展开更多反馈';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "腾讯混元3D",
+  "alternateName": "腾讯混元3D官网首页",
+  "url": "https://hunyuan3d.example.com/",
+  "description": "腾讯混元3D官网首页，聚合腾讯混元3D模型生成、3D大模型能力、建模工具与行业案例，提供开放平台接入与3D资产生产全流程支持。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "腾讯混元3D",
+    "url": "https://hunyuan3d.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://hunyuan3d.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
